@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="16.11.0" />
+    <PackageReference Include="MSTest.TestAdapter" Version="2.2.10" />
+    <PackageReference Include="MSTest.TestFramework" Version="2.2.10" />
+    <ProjectReference Include="..\KueteMaintenanceApp\KueteMaintenanceApp.csproj" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <None Update="KueteMaintenanceCases.csv" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

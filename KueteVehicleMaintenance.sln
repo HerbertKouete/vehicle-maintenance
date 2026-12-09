@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.28701.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KueteMaintenanceApp", "KueteMaintenanceApp\KueteMaintenanceApp.csproj", "{4FB6BA03-355E-4CAF-8068-3A2060A063E1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KueteMaintenanceTests", "KueteMaintenanceTests\KueteMaintenanceTests.csproj", "{556F9171-54DA-46BB-98C5-03BF93B09C67}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4FB6BA03-355E-4CAF-8068-3A2060A063E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4FB6BA03-355E-4CAF-8068-3A2060A063E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4FB6BA03-355E-4CAF-8068-3A2060A063E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4FB6BA03-355E-4CAF-8068-3A2060A063E1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{556F9171-54DA-46BB-98C5-03BF93B09C67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{556F9171-54DA-46BB-98C5-03BF93B09C67}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{556F9171-54DA-46BB-98C5-03BF93B09C67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{556F9171-54DA-46BB-98C5-03BF93B09C67}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

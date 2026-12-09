@@ -1,0 +1,5 @@
+Vehicle,Cost,ExpectedStatus
+AA101BB,120.50,Saved
+AA102BB,0,Enter a positive cost
+AA103BB,-20,Enter a positive cost
+AA104BB,abc,Enter a positive cost
